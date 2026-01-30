@@ -1,0 +1,59 @@
+Body {
+ Background-color: lightblue;
+}
+
+h1 {
+ Text-align: Center;
+}
+
+p {
+Width: 1700px;
+}
+
+
+#paragraph2 {
+Background-color: white;
+Border: 5px solid green;
+Margin:20px;
+Padding: 25px;
+Width: 850px;
+line-height: 30px;
+}
+
+.blue {
+Background-color: blue;
+Color: white;
+}
+
+ol {
+List-style-type: decimal-leading-zero;
+}
+
+a[href="#"]{
+Color: Blue;
+}
+
+a {
+Color: purple;
+}
+
+table {
+Border-collapse: collapse;
+Width: 650px;
+Margin: 10px;
+}
+
+th{
+Border: 2px solid black;
+Background: lightgray;
+Text-align: center;
+Padding: 10px;
+}
+
+td{
+Border: 2px solid black;
+Background: white;
+Text-align:left;
+Padding: 10px;
+}
+
